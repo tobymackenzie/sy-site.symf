@@ -77,7 +77,7 @@ class Controller extends BaseController{
 	/*==
 	allow adding custom functionality to rendering of pages (on override)
 	==*/
-	public function renderPage($view, array $parameters = array(), Response $response = null){
+	public function renderPage($view, array $parameters = array(), ?Response $response = null){
 		$parameters = $this->getGlobalRenderData($parameters);
 		$response = $this->render($view, $parameters, $response);
 		return $response;
