@@ -6,7 +6,7 @@ use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
 
 class PHPInfoCommand extends Command{
-	protected function configure(){
+	protected function configure(): void{
 		$this
 			->setName('info:php')
 			->setDescription('Get information about local PHP install, AKA `phpinfo`')
